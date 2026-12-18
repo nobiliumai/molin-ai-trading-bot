@@ -108,7 +108,7 @@ The eight automated tests cover:
 - Look-ahead bias prevention
 - Historical signal integrity
 
-All eight tests passed in the recorded Windows environment.
+All eight automated tests passed on Windows and on a clean GitHub Actions macOS runner. The macOS integration test also successfully retrieved Coinbase market data and completed a profitable replay (+0.884%, six completed trades, zero remaining BTC), ending December 18, 2026 at 10:21 UTC.
 
 ## AI-Assisted Development
 
@@ -138,8 +138,9 @@ Historical research showed variable profitability across different market condit
 
 Execution prices are approximated using candle data. Real-world spreads, liquidity constraints and additional slippage may affect actual trading performance.
 
-The application is designed for cross-platform Python compatibility. Native macOS execution has not yet been independently verified.
+The application is designed for cross-platform Python compatibility. Execution on macOS has been verified through GitHub Actions using Python 3.12.
 
 ## Conclusion
 
 The project demonstrates rapid AI-assisted product development, systematic experimentation, financial analysis, automated quality assurance and delivery of a reproducible working application.
+

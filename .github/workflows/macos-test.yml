@@ -1,0 +1,32 @@
+﻿name: macOS Compatibility Test
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'bot_v04.py'
+      - 'test_bot_v04.py'
+      - '.github/workflows/macos-test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  macos-test:
+    runs-on: macos-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Run automated tests
+        run: python3 -m unittest -v test_bot_v04.py
+
+      - name: Run latest market replay
+        run: python3 bot_v04.py --out output_v04

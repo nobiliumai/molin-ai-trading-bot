@@ -1,0 +1,14 @@
+__pycache__/
+output/
+.DS_Store
+
+__pycache__/
+*.pyc
+.venv/
+.env
+JUTRO.md
+LOOM.md
+market_data.csv
+output/
+output_v03/
+output_v04/
